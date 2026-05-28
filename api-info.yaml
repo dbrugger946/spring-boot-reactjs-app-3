@@ -1,0 +1,16 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: spring-boot-reactjs-app-3-api
+  description: Weather REST API exposed by Spring Boot backend
+  tags:
+    - rest
+    - openapi
+    - weather
+spec:
+  type: openapi
+  lifecycle: experimental
+  owner: dbrugger946
+  definition:
+    $text: https://springboot-route-demo-project.apps.cluster-kxbmt.dynamic.redhatworkshops.io/v3/api-docs

@@ -1,0 +1,20 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: spring-boot-reactjs-app-3
+  annotations:
+    github.com/project-slug: dbrugger946/spring-boot-reactjs-app-3
+    backstage.io/kubernetes-id: springboot-demo
+    backstage.io/kubernetes-namespace: demo-project
+    backstage.io/kubernetes-label-selector: 'app=springboot-demo'
+  tags:
+    - springboot
+    - api
+    - microservice
+spec:
+  type: service
+  lifecycle: experimental
+  owner: dbrugger946
+  providesApis:
+    - spring-boot-reactjs-app-3-api
